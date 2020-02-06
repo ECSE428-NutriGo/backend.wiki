@@ -1,5 +1,3 @@
-# API Endpoints 
-
 [/nutri/fooditem/](#nutri-fooditem)
 
 [/nutri/meal/](#nutri-meal)
