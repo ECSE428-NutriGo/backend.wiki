@@ -1,12 +1,13 @@
-## API Endpoints 
+# API Endpoints 
 
 [/nutri/fooditem/](#nutri-fooditem)
 
 [/nutri/meal/](#nutri-meal)
 
-<h3 id="nutri-fooditem">/nutri/fooditem/ </h3>
+<h2 id="nutri-fooditem">/nutri/fooditem/ </h2>
 
-<h4>POST</h4>
+<h3>POST</h3>
+Creates a new FoodItem object
 
 ```javascript
 // Request
@@ -31,9 +32,11 @@
 
 ```
 
-<h3 id="nutri-meal">/nutri/meal/ </h3>
+<h2 id="nutri-meal">/nutri/meal/ </h2>
 
-<h4>POST</h4>
+<h3>POST</h3>
+
+Creates a new Meal object
 
 ```javascript
 // Request
