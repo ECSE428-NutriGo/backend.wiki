@@ -1,10 +1,10 @@
 ## API Endpoints 
 
-[/nutri/fooditem/](#/nutri/fooditem/)
+[/nutri/fooditem/](#nutri-fooditem)
 
-[/nutri/meal/](#/nutri/meal/)
+[/nutri/meal/](#nutri-meal)
 
-### /nutri/fooditem/
+<h3 id="nutri-fooditem">/nutri/fooditem/ </h3>
 
 <h4>POST</h4>
 
@@ -31,7 +31,7 @@
 
 ```
 
-### /nutri/meal/
+<h3 id="nutri-meal">/nutri/meal/ </h3>
 
 <h4>POST</h4>
 
