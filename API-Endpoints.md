@@ -2,6 +2,8 @@
 
 [/nutri/meal/](#nutri-meal)
 
+[/nutri/mealentry/](#nutri-mealentry)
+
 <h2 id="nutri-fooditem">/nutri/fooditem/ </h2>
 
 <h3>POST</h3>
@@ -121,6 +123,30 @@ or, alternatively supply macronutrients and no FoodItem IDs
         "fat": 20,
         "user": 1,
         "fooditems": []
+    }
+}
+```
+
+<h2 id="nutri-mealentry">/nutri/mealentry/ </h2>
+
+<h3>POST</h3>
+
+Creates a meal entry
+
+```javascript
+// Request
+{
+    "meal": 1,
+    "timestamp": "2020-02-04T03:02:24.397383Z" // optional
+}
+
+// Response
+{
+    "mealentry": {
+        "id": 1,
+        "timestamp": "2020-02-04T03:02:24.397383Z",
+        "user": 1,
+        "meal": 1
     }
 }
 ```
