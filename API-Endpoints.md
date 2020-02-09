@@ -32,6 +32,45 @@ Creates a new FoodItem object
 
 <h2 id="nutri-meal">/nutri/meal/ </h2>
 
+<h3>GET</h3>
+
+Gets a list of the User's Meals
+
+```javascript
+// Request
+{}
+
+// Response
+{
+    "meals": [
+        {
+            "id": 1,
+            "name": "smoothie",
+            "protein": 50,
+            "carb": 50,
+            "fat": 50,
+            "user": 1,
+            "fooditems": [
+                1,
+                2,
+                3
+            ]
+        },
+        {
+            "id": 2,
+            "name": "snack",
+            "protein": 10,
+            "carb": 30,
+            "fat": 20,
+            "user": 1,
+            "fooditems": [
+                3
+            ]
+        },
+    ]
+}
+```
+
 <h3>POST</h3>
 
 Creates a new Meal object
