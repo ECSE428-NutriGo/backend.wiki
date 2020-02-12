@@ -4,6 +4,8 @@
 
 [/nutri/mealentry/](#nutri-mealentry)
 
+[/nutri/daily/](#nutri-daily)
+
 <h2 id="nutri-fooditem">/nutri/fooditem/ </h2>
 
 <h3>POST</h3>
@@ -148,5 +150,24 @@ Creates a meal entry
         "user": 1,
         "meal": 1
     }
+}
+```
+
+<h2 id="nutri-daily">/nutri/daily/ </h2>
+
+<h3>GET</h3>
+
+Gets the current macronutrient totals that have been entered for that day
+
+```javascript
+// Request
+{}
+
+// Response
+{
+    "num_meals": 2,
+    "protein": 62,
+    "carb": 81,
+    "fat": 23
 }
 ```
