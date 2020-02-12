@@ -45,8 +45,8 @@ To create a new user, perform the following request:
 // Request
 {
     "username": <user email>,
-    "password1": <user email>,
-    "password2": <user email>,
+    "password1": <password>,
+    "password2": <password>,
     "email": <user email>
 }
 
