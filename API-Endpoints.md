@@ -55,10 +55,31 @@ Gets a list of the User's Meals
             "fat": 50,
             "user": 1,
             "fooditems": [
-                1,
-                2,
-                3
-            ]
+                {
+                    "id": 1,
+                    "name": "Banana",
+                    "protein": 20,
+                    "carb": 20,
+                    "fat": 20,
+                    "user": 1
+                },
+                {
+                    "id": 2,
+                    "name": "Apple",
+                    "protein": 10,
+                    "carb": 10,
+                    "fat": 10,
+                    "user": 1
+                },
+                {
+                    "id": 3,
+                    "name": "kiwi",
+                    "protein": 20,
+                    "carb": 20,
+                    "fat": 20,
+                    "user": 1
+                }
+            ],
         },
         {
             "id": 2,
@@ -68,7 +89,14 @@ Gets a list of the User's Meals
             "fat": 20,
             "user": 1,
             "fooditems": [
-                3
+                {
+                    "id": 3,
+                    "name": "kiwi",
+                    "protein": 20,
+                    "carb": 20,
+                    "fat": 20,
+                    "user": 1
+                }
             ]
         },
     ]
