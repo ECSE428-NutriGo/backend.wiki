@@ -34,6 +34,52 @@ Creates a new FoodItem object
 
 ```
 
+<h3>GET</h3>
+Gets all FoodItems in the database
+
+```javascript
+// Request
+{}
+
+// Response
+{
+    "fooditems": [
+        {
+            "id": 1,
+            "name": "Banana",
+            "protein": 20,
+            "carb": 20,
+            "fat": 20,
+            "user": null
+        },
+        {
+            "id": 2,
+            "name": "Apple",
+            "protein": 10,
+            "carb": 10,
+            "fat": 10,
+            "user": null
+        },
+        {
+            "id": 3,
+            "name": "cake",
+            "protein": 20,
+            "carb": 20,
+            "fat": 20,
+            "user": null
+        },
+        {
+            "id": 4,
+            "name": "oatmeal",
+            "protein": 9,
+            "carb": 36,
+            "fat": 12,
+            "user": 1
+        }
+    ]
+}
+```
+
 <h2 id="nutri-meal">/nutri/meal/ </h2>
 
 <h3>GET</h3>
