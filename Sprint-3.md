@@ -156,6 +156,56 @@ query meals by macronutrients
 <h3>method</h3>
 edit date & time of meal entry
 
+```
+// request
+{
+	"meal_entry": 9,
+	"timestamp": "2020-01-06T21:49:23.699442Z"
+}
+
+// response
+{
+    "mealentry": {
+        "id": 9,
+        "timestamp": "2020-01-06T21:49:23.699442Z",
+        "user": 1332,
+        "meal": 76
+    }
+}
+```
+
 <h2 id="query-entries-by-mn">/ </h2>
 <h3>method</h3>
 query meal entries by macronutrients
+
+```
+// request
+{
+        // same as query meal by macro
+	"carb_low": 20
+        ...
+        carb_high
+        fat_low
+        fat_high
+        protein_low 
+        protein_high
+}
+
+// response
+{
+    "mealentries": [
+        {
+            "id": 9,
+            "timestamp": "2020-01-06T21:49:23.699442Z",
+            "user": 1332,
+            "meal": 76
+        },
+        {
+            "id": 10,
+            "timestamp": "2020-03-16T21:51:06.799247Z",
+            "user": 1332,
+            "meal": 76
+        }
+    ]
+}
+```
