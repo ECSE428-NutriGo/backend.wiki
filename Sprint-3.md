@@ -10,7 +10,7 @@
 
 [query meal entries by macronutrients](#query-entries-by-mn)
 
-<h2 id="remove-user">/profile/lockout/ DELETE</h2>
+<h2 id="remove-user">/profile/lockout/</h2>
 
 <h3>DELETE</h3>
 Remove an existing user
@@ -26,4 +26,47 @@ Remove an existing user
     "message": "User user.to.delete@aol.com is deleted"
 }
 
+```
+
+<h2 id="add-fooditem">/nutri/meal/</h2>
+
+<h3>PUT</h3>
+Add fooditem to a meal
+
+```
+// Request
+{
+    "meal": 76,
+    "fooditem": 724
+}
+
+// Response
+{
+    "meal": {
+        "id": 76,
+        "fooditems": [
+            {
+                "id": 723,
+                "name": "Apple",
+                "protein": 1,
+                "carb": 19,
+                "fat": 0,
+                "user": 1332
+            },
+            {
+                "id": 724,
+                "name": "Avocado",
+                "protein": 3,
+                "carb": 4,
+                "fat": 21,
+                "user": 1332
+            }
+        ],
+        "name": "fruits",
+        "protein": 4,
+        "carb": 23,
+        "fat": 21,
+        "user": 1332
+    }
+}
 ```
