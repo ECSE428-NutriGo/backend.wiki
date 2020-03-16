@@ -74,6 +74,7 @@ Add fooditem to a meal
 <h2 id="query-by-fi">/nutri/meal/item/ </h2>
 <h3>GET</h3>
 query meals by fooditem
+
 ```
 //request
 {
@@ -133,6 +134,7 @@ query meals by fooditem
 <h2 id="query-by-mn">/nutri/meal/range </h2>
 <h3>GET</h3>
 query meals by macronutrients
+
 ```
 // request
 {
