@@ -6,7 +6,7 @@
 
 [query meals by macronutrients](#query-by-mn)
 
-[edit date & time of meal entry](#query-by-mn)
+[edit date & time of meal entry](#edit-me-time)
 
 [query meal entries by macronutrients](#query-entries-by-mn)
 
@@ -70,3 +70,19 @@ Add fooditem to a meal
     }
 }
 ```
+
+<h2 id="query-by-fi">/ </h2>
+<h3>method</h3>
+query meals by fooditem
+
+<h2 id="query-by-mn">/ </h2>
+<h3>method</h3>
+query meals by macronutrients
+
+<h2 id="edit-me-time">/ </h2>
+<h3>method</h3>
+edit date & time of meal entry
+
+<h2 id="query-entries-by-mn">/ </h2>
+<h3>method</h3>
+query meal entries by macronutrients
