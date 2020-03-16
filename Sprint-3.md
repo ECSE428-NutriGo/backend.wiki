@@ -71,13 +71,84 @@ Add fooditem to a meal
 }
 ```
 
-<h2 id="query-by-fi">/ </h2>
-<h3>method</h3>
+<h2 id="query-by-fi">/nutri/meal/item/ </h2>
+<h3>GET</h3>
 query meals by fooditem
+```
+//request
+{
+	"fooditems": [724] // or could do something like [723, 724]
+}
+// response
+{
+    "meals": [
+        {
+            "id": 76,
+            "fooditems": [
+                {
+                    "id": 723,
+                    "name": "Apple",
+                    "protein": 1,
+                    "carb": 19,
+                    "fat": 0,
+                    "user": 1332
+                },
+                {
+                    "id": 724,
+                    "name": "Avocado",
+                    "protein": 3,
+                    "carb": 4,
+                    "fat": 21,
+                    "user": 1332
+                }
+            ],
+            "name": "fruits",
+            "protein": 4,
+            "carb": 23,
+            "fat": 21,
+            "user": 1332
+        },
+        {
+            "id": 78,
+            "fooditems": [
+                {
+                    "id": 724,
+                    "name": "Avocado",
+                    "protein": 3,
+                    "carb": 4,
+                    "fat": 21,
+                    "user": 1332
+                }
+            ],
+            "name": "keto",
+            "protein": 3,
+            "carb": 4,
+            "fat": 21,
+            "user": 1332
+        }
+    ]
+}
+```
 
-<h2 id="query-by-mn">/ </h2>
-<h3>method</h3>
+<h2 id="query-by-mn">/nutri/meal/range </h2>
+<h3>GET</h3>
 query meals by macronutrients
+```
+// request
+{
+        fat_low: 12, ... // each of these params is optional and defaults to 0 or MAX_VALUE
+        fat_high 
+        carb_low
+        carb_high
+        protein_low 
+        protein_high
+}
+
+// response
+{
+    list of meals, same as query by fooditem 
+}
+```
 
 <h2 id="edit-me-time">/ </h2>
 <h3>method</h3>
